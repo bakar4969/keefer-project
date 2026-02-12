@@ -1,0 +1,269 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header{
+  display: flex;
+  justify-content: space-between;
+  height: 120px;
+}
+.navbar{
+display: flex;
+justify-content: flex-end;
+align-items: flex-end;
+padding: 10px 30px;
+background-color: brown;
+
+
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  
+  
+}
+.nav-links a {
+ padding: 5px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 16px;
+  transition: color 0.3s ease;
+  
+}
+
+.nav-links a:hover {
+  background-color: gray;
+  height: 300px;
+
+  
+}
+.right-ban{
+  
+margin: 20px;
+background-image: url(form_bg1\ resizee.jpg);
+height: 415px;
+width: 700px;
+background-size: cover;
+background-repeat: no-repeat;
+box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+max-width: 1200px;
+
+}
+.left-ban{
+  margin: 20px;
+  background-image: url(gurantee_banner.gif);
+height: 415px;
+width: 700px;
+background-size: cover;
+background-repeat: no-repeat;
+box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+
+
+}
+
+
+.hero{
+display: flex;
+justify-content: space-between;
+
+
+}
+
+.hero-form{
+
+max-width: 300px;
+border-radius: 21px ;
+box-shadow: black;
+
+}
+.img-conf{
+  display: flex;
+  justify-content: flex-end;
+  transform: rotate(20deg);
+  margin-left: 600px;
+  margin-top: 50px;
+}
+.right-ban h3{
+background-color: brown;
+width: 130px;
+padding: 5px;
+color: white;
+}
+.right-ban h4{
+text-align: center;
+
+font-weight: bolder;
+
+}
+.number{
+  font-size: large;
+  font-weight: bolder;
+}
+.qr{
+  color: blue;
+  font-size: 20px;
+}
+.parag{
+text-align: center;
+
+}
+.row1{
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+
+}
+.form-row{
+display: flex;
+margin-left: 200px;
+margin-bottom: 10px;
+
+
+}
+.form-row2{
+  display: flex;
+  margin-left: 300px;
+}
+
+.ask-us{
+  display: inline;
+
+
+}
+.btn{
+  
+  
+ 
+ text-align: center;
+  
+  background-color: brown;
+  padding: 10px;
+  color: white;
+  font-weight: bold;
+}
+.infobox-container{
+display: flex;
+max-width: 1200px;
+
+
+
+
+
+}
+
+.pasteboard{
+display: flex;
+gap: 80px;
+padding: 20px;
+
+}
+
+.law-blogs{
+  display: flex;
+  gap: 30px;
+  padding: 20px;
+}
+
+
+.text2 {
+width: 499px;
+ border-left:1px solid #cfcfcf;
+    border-right:1px solid #cfcfcf;
+    
+}
+.learn-more{
+
+  display: flex;
+}
+
+.case-result{
+display: flex;
+gap: 20px;
+padding: 20px;
+
+}
+
+.twologo{
+display: flex;
+gap: 30px;
+
+}
+.text3{
+margin-left: 70px;
+margin-top: 30px;
+
+}
+.text3 button{
+  display: flex;
+  justify-content: flex-end;
+}
+
+
+
+
+.practice-item{
+  background-color: #cfcfcf;
+  width: 200px;
+  font-weight: bolder;
+  box-shadow: 0 18px 10px -6px rgba(0,0,0,0.4);
+  
+  
+  
+}
+.practice-item a{
+  text-decoration: none;
+  display: flex;
+  justify-content: flex-end;
+  color: white;
+  font-size: 10px;
+  font-weight: bolder;
+}
+.dui{
+  padding: 10px;
+}
+.sec-container{
+  display: flex;
+  gap: 120px;
+}
+.clients{
+  padding: 10px;
+}
+
+.clickhere1{
+    position: relative;
+    display: inline-block;
+    padding: 10px 20px;
+    background: brown;
+    color: #fff;
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    margin-top: 20px;
+    
+}
+
+/* upper line */
+.clickhere1::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -3px;
+    width: 150px;
+    height: 1px;
+    background: #000;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.4);
+    
+}
+
+span{
+  color: brown;
+
+  }
+   
+   .last-logo{
+    padding: 20px;
+   }
